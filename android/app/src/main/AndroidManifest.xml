@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.READ_CALENDAR" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
     <application
         android:label="H.E.R.M.E.S."
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
         android:theme="@style/Theme.Hermes"
         android:allowBackup="false">
 
@@ -15,8 +25,7 @@
             </intent-filter>
         </activity>
 
-        <!-- Tri des notifications : l'utilisateur active l'accès dans les réglages.
-             Rien ne quitte l'appareil. -->
+        <!-- Tri des notifications : activé par l'utilisateur, rien ne quitte l'appareil. -->
         <service
             android:name=".HermesNotificationListener"
             android:label="H.E.R.M.E.S. — tri des notifications"
@@ -26,5 +35,36 @@
                 <action android:name="android.service.notification.NotificationListenerService" />
             </intent-filter>
         </service>
+
+        <!-- Présence permanente discrète, démarrée par l'utilisateur.
+             specialUse : présence personnelle, aucun travail lourd. -->
+        <service
+            android:name=".PresenceService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Personal assistant presence: discreet ongoing notification, morning briefing and routine anticipation chosen by the user." />
+        </service>
+
+        <receiver android:name=".BootReceiver" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+        <receiver android:name=".BriefingReceiver" android:exported="false" />
+        <receiver android:name=".ReminderReceiver" android:exported="false" />
+
+        <receiver
+            android:name=".HermesWidget"
+            android:label="H.E.R.M.E.S."
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_hermes_info" />
+        </receiver>
     </application>
 </manifest>

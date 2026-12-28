@@ -6,6 +6,7 @@ plugins {
 android {
     namespace = "os.hermes.app"
     compileSdk = 35
+    buildToolsVersion = "35.0.0"
 
     defaultConfig {
         applicationId = "os.hermes.app"
