@@ -53,6 +53,7 @@ hermes-os/
 ## État
 
 - [x] Vision et blueprint
+- [x] Identité visuelle : orbe vivant (docs/BRAND.md)
 - [x] Prototype du cortex de routines (Python, bibliothèque standard uniquement)
 - [ ] App Android : briefing du matin + tri des notifications + mémoire locale
 - [ ] Voix et présence (orbe, tuile rapide, assistant par défaut)
