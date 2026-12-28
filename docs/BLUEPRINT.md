@@ -74,7 +74,7 @@ Le fondateur a déjà construit des SaaS sans clients, faute de canal. Ce projet
 ## 9. Décisions déjà prises
 
 - Mobile-first, Android d'abord, Kotlin natif.
-- Dépôt privé au départ ; ouverture publique quand la stratégie l'exige.
+- Dépôt public dès la fondation (décision du fondateur, 2026-12-27) : construire en public comme canal de distribution. Sans licence pour le moment, donc droits réservés par défaut ; le choix d'une licence open source se fera quand l'édition Power et la communauté le justifieront.
 - Nom du système : HERMÈS OS ; persona de l'assistant : JarvisII.
 - Référence matérielle : Galaxy A36 5G (Snapdragon 6 Gen 3).
 - Zéro dépense avant revenu.
