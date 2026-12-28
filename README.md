@@ -47,7 +47,7 @@ hermes-os/
 ├── cortex/                # prototype du cortex de routines (LIF/STDP)
 │   ├── hermes_cortex.py
 │   └── test_cortex.py
-└── android/               # app Android Kotlin (à venir, jalon 1)
+└── android/               # app Android Kotlin (jalon 1)
 ```
 
 ## État
