@@ -1,0 +1,22 @@
+# Android / Gradle
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets — jamais dans le dépôt
+.env
+*.keystore
+keystore.properties
+google-services.json
+
+# Modèles locaux téléchargés
+models/
+*.gguf
+*.bin
