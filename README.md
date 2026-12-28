@@ -4,6 +4,7 @@
 
 **H.E.R.M.E.S.** — **H**ôte **E**xécutif des **R**outines **M**émorisées, **E**xécution par **S**pikes.
 Em português: **H**abilidoso **E**xecutivo das **R**otinas **M**emorizadas, **E**xecução por **S**pikes.
+In English: **H**abit-learning **E**xecutive **R**outine **M**emory, **E**xecution by **S**pikes.
 
 HERMÈS est un assistant IA personnel **mobile-first** (Android d'abord) qui vise à dépasser les assistants de bureau type JARVIS, OpenJarvis et OpenUltron sur le terrain qui compte : la vie réelle, dans la poche.
 

@@ -5,6 +5,7 @@ Priorité déclarée : HERMES mobile passe avant Tunde, Rolou et REPACTIA.
 
 **H.E.R.M.E.S.** — **H**ôte **E**xécutif des **R**outines **M**émorisées, **E**xécution par **S**pikes.
 Em português: **H**abilidoso **E**xecutivo das **R**otinas **M**emorizadas, **E**xecução por **S**pikes.
+In English: **H**abit-learning **E**xecutive **R**outine **M**emory, **E**xecution by **S**pikes.
 
 ## 1. Le problème
 
