@@ -1,6 +1,9 @@
-# HERMÈS OS — JarvisII mobile
+# H.E.R.M.E.S. — HERMÈS OS mobile
 
-> Il ne répond pas seulement. Il te connaît, anticipe et agit.
+> Ce n'est pas une app. C'est une présence. Il ne répond pas seulement : il te connaît, anticipe et agit avant que tu demandes.
+
+**H.E.R.M.E.S.** — **H**ôte **E**xécutif des **R**outines **M**émorisées, **E**xécution par **S**pikes.
+Em português: **H**abilidoso **E**xecutivo das **R**otinas **M**emorizadas, **E**xecução por **S**pikes.
 
 HERMÈS est un assistant IA personnel **mobile-first** (Android d'abord) qui vise à dépasser les assistants de bureau type JARVIS, OpenJarvis et OpenUltron sur le terrain qui compte : la vie réelle, dans la poche.
 
@@ -29,7 +32,7 @@ Sa signature : un **cortex de routines** inspiré des réseaux de neurones à sp
 
 ## Premier jalon démontrable
 
-Au réveil, l'utilisateur déverrouille son téléphone. JarvisII le reconnaît et lui donne l'essentiel : nuit, journée à venir, les 3 notifications qui comptent sur des dizaines, heure de départ à prévoir. Puis il exécute, sous ses yeux, des actions réelles dans ses apps. Le soir, il a déjà appris quelque chose de sa journée.
+Au réveil, l'utilisateur déverrouille son téléphone. HERMES le reconnaît et lui donne l'essentiel : nuit, journée à venir, les 3 notifications qui comptent sur des dizaines, heure de départ à prévoir. Puis il exécute, sous ses yeux, des actions réelles dans ses apps. Le soir, il a déjà appris quelque chose de sa journée.
 
 ## Structure du dépôt
 

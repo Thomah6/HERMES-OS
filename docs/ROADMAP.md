@@ -19,7 +19,7 @@ App Android Kotlin :
 - Mémoire locale minimale : faits que l'utilisateur dicte ou corrige.
 - Cortex branché sur les événements réels (déverrouillage, apps, lieu) en mode observation : il apprend, il ne propose pas encore.
 
-**Sortie** : vidéo « meu bom dia com JarvisII » tournée en conditions réelles ; liste d'attente ouverte.
+**Sortie** : vidéo « meu bom dia com HERMES » tournée en conditions réelles ; liste d'attente ouverte.
 
 ## Jalon 2 — Présence et anticipation
 
@@ -28,7 +28,7 @@ App Android Kotlin :
 - Premières anticipations du cortex proposées à l'utilisateur, avec explication et retour (accepté/ignoré).
 - Routines enseignées par l'utilisateur (une phrase → plusieurs actions déterministes).
 
-**Sortie** : JarvisII propose de lui-même une action utile, apprise d'une routine réelle, et l'utilisateur l'accepte.
+**Sortie** : HERMES propose de lui-même une action utile, apprise d'une routine réelle, et l'utilisateur l'accepte.
 
 ## Jalon 3 — Agents d'action
 

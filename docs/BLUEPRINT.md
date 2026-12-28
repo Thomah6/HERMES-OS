@@ -1,7 +1,10 @@
-# Blueprint — HERMÈS OS / JarvisII mobile
+# Blueprint — H.E.R.M.E.S. / HERMÈS OS mobile
 
 Date de fondation : 2026-12-27. Fondateur : Hermès (Thomah6).
-Priorité déclarée : JarvisII mobile passe avant Tunde, Rolou et REPACTIA.
+Priorité déclarée : HERMES mobile passe avant Tunde, Rolou et REPACTIA.
+
+**H.E.R.M.E.S.** — **H**ôte **E**xécutif des **R**outines **M**émorisées, **E**xécution par **S**pikes.
+Em português: **H**abilidoso **E**xecutivo das **R**otinas **M**emorizadas, **E**xecução por **S**pikes.
 
 ## 1. Le problème
 
@@ -11,7 +14,9 @@ Le téléphone, lui, sait déjà tout : où l'utilisateur est, ce qui le dérang
 
 ## 2. La promesse
 
-« Tu te réveilles, tu déverrouilles, JarvisII sait déjà ce qui compte aujourd'hui — et il s'en occupe. »
+« Tu te réveilles, tu déverrouilles, HERMES sait déjà ce qui compte aujourd'hui — et il s'en occupe. »
+
+Ce n'est pas une app, c'est une **présence** : un deuxième système nerveux dans la poche. Les assistants actuels attendent qu'on tape ; HERMES vit avec l'utilisateur, connaît ses routines et agit avant qu'il demande. Quatre couches : **percevoir** (voix, notifications, lieu, agenda, santé, caméra), **apprendre comme un cerveau** (cortex LIF/STDP), **agir** (agents sous permission, journal d'audit), **être présent** (voix, orbe, caractère). Et le différenciateur que les géants rateront : la **confiance** — mémoire locale qui appartient à l'utilisateur, effaçable et exportable, cloud seulement pour le raisonnement lourd. Le futuriste qui marche sur le téléphone du peuple (référence Galaxy A36), pas sur un mur d'écrans.
 
 Trois verbes : **connaître** (mémoire personnelle), **anticiper** (cortex de routines), **agir** (agents sous permission).
 
@@ -55,7 +60,7 @@ Le coût marginal doit rester proche de zéro : le cortex et la mémoire tournen
 
 Le fondateur a déjà construit des SaaS sans clients, faute de canal. Ce projet doit naître avec sa distribution :
 
-- **Build in public en vidéo courte** (PT d'abord, FR ensuite) : chaque jalon = une démo réelle de 30 secondes sur le Galaxy A36, format « meu bom dia com JarvisII ».
+- **Build in public en vidéo courte** (PT d'abord, FR ensuite) : chaque jalon = une démo réelle de 30 secondes sur le Galaxy A36, format « meu bom dia com HERMES ».
 - **Liste d'attente dès le jalon 1**, avant la sortie Play Store.
 - **Édition Power open source** pour la communauté dev (le canal qui a fait OpenUltron : GitHub + démos).
 - Objectif : un produit « uau » qui se montre, pas qui s'explique.
@@ -68,13 +73,13 @@ Le fondateur a déjà construit des SaaS sans clients, faute de canal. Ce projet
 | Batterie / RAM sur milieu de gamme | Cortex événementiel, modèle local petit et quantifié, budgets mesurés sur A36 |
 | Vie privée (notifications, lieu, santé) | Local-first, permissions progressives, audit visible, effacement simple |
 | Coût des modèles cloud | Routeur local → gratuit → payant, quotas, cache |
-| Dispersion (autres projets du fondateur) | Priorité unique déclarée : JarvisII mobile |
+| Dispersion (autres projets du fondateur) | Priorité unique déclarée : HERMES mobile |
 | Copie par un gros acteur | Vitesse, communauté, mémoire personnelle non transférable, FR/PT d'abord |
 
 ## 9. Décisions déjà prises
 
 - Mobile-first, Android d'abord, Kotlin natif.
 - Dépôt public dès la fondation (décision du fondateur, 2026-12-27) : construire en public comme canal de distribution. Sans licence pour le moment, donc droits réservés par défaut ; le choix d'une licence open source se fera quand l'édition Power et la communauté le justifieront.
-- Nom du système : HERMÈS OS ; persona de l'assistant : JarvisII.
+- Nom du système : HERMÈS OS ; persona de l'assistant : H.E.R.M.E.S. (Hôte Exécutif des Routines Mémorisées, Exécution par Spikes), validé par le fondateur le 2026-12-27. Vision validée le même jour : une présence qui anticipe et agit, confiance locale d'abord — « je veux choquer ».
 - Référence matérielle : Galaxy A36 5G (Snapdragon 6 Gen 3).
 - Zéro dépense avant revenu.
